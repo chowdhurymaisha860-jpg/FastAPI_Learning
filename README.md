@@ -96,10 +96,13 @@ http://127.0.0.1:8000/docs
 ```
 
 ## Live Demo
+## Live Demo
 
-Live API: [Add your Render URL here]
+Live API: [https://fastapi-learning-dlmj.onrender.com](https://fastapi-learning-dlmj.onrender.com)
 
-Swagger Documentation: [Add your Render URL here]/docs
+Swagger Documentation:[https://fastapi-learning-dlmj.onrender.com/docs](https://fastapi-learning-dlmj.onrender.com/docs)
+
+Alternative API Documentation: [https://fastapi-learning-dlmj.onrender.com/redoc](https://fastapi-learning-dlmj.onrender.com/redoc)
 
 ## Data Storage
 
